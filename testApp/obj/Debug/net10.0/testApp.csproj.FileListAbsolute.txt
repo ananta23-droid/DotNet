@@ -1,0 +1,14 @@
+/home/user/Desktop/6th sem/dotnet/testApp/bin/Debug/net10.0/testApp
+/home/user/Desktop/6th sem/dotnet/testApp/bin/Debug/net10.0/testApp.deps.json
+/home/user/Desktop/6th sem/dotnet/testApp/bin/Debug/net10.0/testApp.runtimeconfig.json
+/home/user/Desktop/6th sem/dotnet/testApp/bin/Debug/net10.0/testApp.dll
+/home/user/Desktop/6th sem/dotnet/testApp/bin/Debug/net10.0/testApp.pdb
+/home/user/Desktop/6th sem/dotnet/testApp/obj/Debug/net10.0/testApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/Desktop/6th sem/dotnet/testApp/obj/Debug/net10.0/testApp.AssemblyInfoInputs.cache
+/home/user/Desktop/6th sem/dotnet/testApp/obj/Debug/net10.0/testApp.AssemblyInfo.cs
+/home/user/Desktop/6th sem/dotnet/testApp/obj/Debug/net10.0/testApp.csproj.CoreCompileInputs.cache
+/home/user/Desktop/6th sem/dotnet/testApp/obj/Debug/net10.0/testApp.dll
+/home/user/Desktop/6th sem/dotnet/testApp/obj/Debug/net10.0/refint/testApp.dll
+/home/user/Desktop/6th sem/dotnet/testApp/obj/Debug/net10.0/testApp.pdb
+/home/user/Desktop/6th sem/dotnet/testApp/obj/Debug/net10.0/testApp.genruntimeconfig.cache
+/home/user/Desktop/6th sem/dotnet/testApp/obj/Debug/net10.0/ref/testApp.dll
